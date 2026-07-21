@@ -1,0 +1,1 @@
+Corpus ReWriter v2.28 transport backup. Parts are Base64 text; use RESTORE_V228_FROM_GITHUB.ps1 to reconstruct the ZIP.
