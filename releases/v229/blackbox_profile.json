@@ -1,0 +1,59 @@
+{
+  "version": 14,
+  "name": "Black-box structural rewrite V1",
+  "mode": "single-pass-structural-rewrite",
+  "generation": {
+    "callsPerSemanticBlock": 1,
+    "candidateCount": 1,
+    "retryOnStyle": false,
+    "retryOnInvariantFailure": false,
+    "candidateTournament": false,
+    "styleScoring": false,
+    "humanizePass": false,
+    "repairRewritePass": false
+  },
+  "rewrite": {
+    "workOnWholeBlock": true,
+    "preferStructuralChangeBeforeLexicalChange": true,
+    "allowIndependentFactReorder": true,
+    "allowSubjectChange": true,
+    "allowVoiceChange": true,
+    "allowSentenceMerge": true,
+    "allowSentenceSplit": true,
+    "verbalizeNominalizations": true,
+    "deduplicateByRepackaging": true,
+    "forceEveryWordToChange": false,
+    "allowMinimalTextPassthrough": true
+  },
+  "hardInvariants": {
+    "numbers": true,
+    "dates": true,
+    "percentages": true,
+    "amounts": true,
+    "codes": true,
+    "references": true,
+    "quotedTerms": true,
+    "rolesAndStatuses": "prompt-locked",
+    "negation": "prompt-locked",
+    "conditions": "prompt-locked",
+    "modality": "prompt-locked",
+    "causeEffect": "prompt-locked",
+    "dependentActionOrder": "prompt-locked"
+  },
+  "disabledV228Mechanisms": [
+    "typed-structural-risk-candidate-gating",
+    "discourse-memory-selection",
+    "author-dynamics-score",
+    "recursive-trajectory-style-score-as-selector",
+    "punctuation-style-score",
+    "marker-group-score",
+    "candidate-selection-loop",
+    "post-generation-humanization",
+    "post-generation-style-repair"
+  ],
+  "output": {
+    "returnOnlyRewrite": true,
+    "noExplanation": true,
+    "noVariants": true
+  }
+}
